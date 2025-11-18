@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        fieldset {
+            width: 500px;
+            padding: 15px;
+        }
+        legend {
+            font-weight: bold;
+        }
+        .fila {
+            margin-bottom: 10px;
+        }
+        label {
+            margin-right: 10px;
+        }
+        .ens {
+            margin-left: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<form action="3.php" method="post"> 
+    <fieldset>
+        <legend>DATOS DEL ALUMNO:</legend>
+
+        <div class="fila">
+            <label>Introduzca su nombre:</label>
+            <input type="text" name="nombre" size="25">
+        </div>
+
+        <div class="fila">
+            <label>Introduzca su teléfono:</label>
+            <input type="text" name="telefono" size="15">
+            <label class="ens">Matriculado</label>
+            <input type="checkbox" name="matriculado">
+        </div>
+
+        <div class="fila">
+            <span style="font-weight: bold; margin-right: 10px;">Enseñanza:</span><br>
+
+            <input type="radio" name="ensenanza" value="Secundaria">
+            <label>Secundaria</label>
+
+            <input type="radio" name="ensenanza" value="Bachillerato" class="ens">
+            <label>Bachillerato</label><br>
+
+            <input type="radio" name="ensenanza" value="Ciclo Medio">
+            <label>Ciclo Medio</label>
+
+            <input type="radio" name="ensenanza" value="Ciclo Superior" class="ens">
+            <label>Ciclo Superior</label>
+        </div>
+
+        <div class="fila">
+            <label>Mostrar datos:</label>
+            <select name="mostrar">
+                <option>Por Pantalla</option>
+                <option >En Archivo datos.txt</option>
+            </select>
+        </div>
+    <button type="submit" value="Enviar">Enviar Datos</button>
+    </fieldset>
+</form>
+
+</body>
+</html>
